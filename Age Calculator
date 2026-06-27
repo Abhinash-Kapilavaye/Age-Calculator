@@ -1,0 +1,10 @@
+birth=int(input("enter your birth year:"))
+current_year=2026
+age = current_year - birth
+print(age)
+
+"""first 
+program to calculate age based on birth year and current year. 
+The user is prompted to input their birth year,
+and the program calculates their age by subtracting the birth year from the current year (2026). 
+Finally, it prints the calculated age.  """
